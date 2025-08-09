@@ -1,0 +1,53 @@
+/* Fondo general */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f8ff;
+  color: #333;
+  text-align: center;
+  padding: 50px;
+}
+
+/* Título */
+h2 {
+  color: #0077b6;
+  margin-bottom: 30px;
+}
+
+/* Etiquetas */
+label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+/* Campos de entrada */
+input[type="number"] {
+  padding: 10px;
+  width: 200px;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+/* Botón */
+button {
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0077b6;
+}
+
+/* Resultado */
+#resultado {
+  margin-top: 30px;
+  font-size: 1.2em;
+  color: #023e8a;
+}
